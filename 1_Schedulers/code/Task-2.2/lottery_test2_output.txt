@@ -1,0 +1,208 @@
+=== Simple WRR test ===
+program with pid: 7 with tickets 10
+C1
+C2
+program with pid: 5 with tickets 10
+A1
+A2
+A3
+A4
+A5
+program with pid: 7 with tickets 3
+C3
+C4
+C5
+C6
+program with pid: 5 with tickets 20
+A6
+A7
+A8
+A9
+program with pid: 5 with tickets 20
+A10
+A11
+A12
+A13
+program with pid: 5 with tickets 20
+A14
+A15
+A16
+A17
+program with pid: 5 with tickets 20
+A18
+A19
+A20
+A21
+program with pid: 6 with tickets 10
+program with pid: 5 with tickets 20
+A22
+A23
+A24
+A25
+program with pid: 6 with tickets 30
+program with pid: 5 with tickets 20
+A26
+A27
+A28
+program with pid: 6 with tickets 30
+program with pid: 5 with tickets 20
+A29
+A30
+A31
+A32
+program with pid: 5 with tickets 20
+A33
+A34
+A35
+A36
+A37
+program with pid: 5 with tickets 20
+A38
+A39
+A40
+A41
+program with pid: 7 with tickets 3
+C7
+C8
+C9
+C10
+program with pid: 5 with tickets 20
+A42
+A43
+A44
+program with pid: 6 with tickets 30
+program with pid: 5 with tickets 20
+A45
+A46
+A47
+A48
+A49
+program with pid: 5 with tickets 20
+A50
+
+Recursive sum completed!
+program with pid: 4 with tickets 10
+program with pid: 7 with tickets 3
+C11
+C12
+program with pid: 6 with tickets 30
+program with pid: 7 with tickets 3
+C13
+C14
+C15
+C16
+program with pid: 6 with tickets 30
+B1
+B2
+B3
+B4
+B5
+program with pid: 6 with tickets 30
+B6
+B7
+B8
+B9
+program with pid: 6 with tickets 30
+B10
+B11
+B12
+B13
+program with pid: 6 with tickets 30
+B14
+B15
+B16
+B17
+program with pid: 6 with tickets 30
+B18
+B19
+B20
+B21
+program with pid: 6 with tickets 30
+B22
+B23
+B24
+program with pid: 6 with tickets 30
+B25
+B26
+B27
+B28
+program with pid: 6 with tickets 30
+B29
+B30
+B31
+B32
+program with pid: 6 with tickets 30
+B33
+B34
+B35
+B36
+program with pid: 7 with tickets 3
+C17
+C18
+C19
+C20
+program with pid: 6 with tickets 30
+B37
+B38
+B39
+B40
+program with pid: 6 with tickets 30
+B41
+B42
+B43
+B44
+program with pid: 6 with tickets 30
+B45
+B46
+B47
+B48
+program with pid: 6 with tickets 30
+B49
+B50
+
+file.txt read completely!
+program with pid: 4 with tickets 10
+program with pid: 7 with tickets 3
+C21
+program with pid: 7 with tickets 3
+C22
+C23
+C24
+C25
+program with pid: 7 with tickets 3
+C26
+C27
+C28
+C29
+program with pid: 7 with tickets 3
+C30
+C31
+C32
+C33
+program with pid: 7 with tickets 3
+C34
+C35
+C36
+C37
+program with pid: 7 with tickets 3
+C38
+C39
+C40
+C41
+program with pid: 7 with tickets 3
+C42
+C43
+C44
+C45
+program with pid: 7 with tickets 3
+C46
+C47
+C48
+C49
+program with pid: 7 with tickets 3
+C50
+
+Printed Random Characters!!
+program with pid: 4 with tickets 10
+
+=== WRR test finished ===

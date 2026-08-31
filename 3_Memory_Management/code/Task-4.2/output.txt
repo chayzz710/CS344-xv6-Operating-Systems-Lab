@@ -1,0 +1,2606 @@
+=== MRU Demand Paging Test ===
+Allocating 200 pages (800 KB)...
+Memory allocated at address: 0x0x0000000000004000
+Starting random access pattern...
+
+--- Iteration 1/50 ---
+Page fault at 0x4000: allocated new page
+Page fault at 0x11000: allocated new page
+Page fault at 0x1e000: allocated new page
+Page fault at 0x2b000: allocated new page
+Page fault at 0x38000: allocated new page
+Page fault at 0x45000: allocated new page
+Page fault at 0x52000: allocated new page
+Page fault at 0x5f000: allocated new page
+Page fault at 0x6c000: allocated new page
+Page fault at 0x79000: allocated new page
+Page fault at 0x86000: allocated new page
+Page fault at 0x93000: allocated new page
+Page fault at 0xa0000: allocated new page
+Page fault at 0xad000: allocated new page
+Page fault at 0xba000: allocated new page
+Page fault at 0xc7000: allocated new page
+Page fault at 0xc000: allocated new page
+Page fault at 0x19000: allocated new page
+Page fault at 0x26000: allocated new page
+Page fault at 0x33000: allocated new page
+  Page Faults: 20 | Swap-ins: 0 | Swap-outs: 0
+
+  Current MRU List:
+=== MRU List (Most Recent -> Least Recent) ===
+  [0] PID=5, VA=0x3000
+  [1] PID=5, VA=0x33000
+  [2] PID=5, VA=0x26000
+  [3] PID=5, VA=0x19000
+  [4] PID=5, VA=0xc000
+  [5] PID=5, VA=0xc7000
+  [6] PID=5, VA=0xba000
+  [7] PID=5, VA=0xad000
+  [8] PID=5, VA=0xa0000
+  [9] PID=5, VA=0x93000
+  [10] PID=5, VA=0x86000
+  [11] PID=5, VA=0x79000
+  [12] PID=5, VA=0x6c000
+  [13] PID=5, VA=0x5f000
+  [14] PID=5, VA=0x52000
+  [15] PID=5, VA=0x45000
+  [16] PID=5, VA=0x38000
+  [17] PID=5, VA=0x2b000
+  [18] PID=5, VA=0x1e000
+  [19] PID=5, VA=0x11000
+  [20] PID=5, VA=0x4000
+  [21] PID=5, VA=0x14000
+  [22] PID=4, VA=0x4000
+  [23] PID=4, VA=0x1000
+  [24] PID=1, VA=0x3000
+Total pages in MRU list: 25
+
+--- Iteration 2/50 ---
+Page fault at 0x15000: allocated new page
+Page fault at 0x22000: allocated new page
+Page fault at 0x2f000: allocated new page
+Page fault at 0x3c000: allocated new page
+Page fault at 0x49000: allocated new page
+Page fault at 0x56000: allocated new page
+Page fault at 0x63000: allocated new page
+Page fault at 0x70000: allocated new page
+Page fault at 0x7d000: allocated new page
+Page fault at 0x8a000: allocated new page
+Page fault at 0x97000: allocated new page
+Page fault at 0xa4000: allocated new page
+Page fault at 0xb1000: allocated new page
+Page fault at 0xbe000: allocated new page
+Page fault at 0xcb000: allocated new page
+Page fault at 0x10000: allocated new page
+Page fault at 0x1d000: allocated new page
+Page fault at 0x2a000: allocated new page
+Page fault at 0x37000: allocated new page
+Page fault at 0x44000: allocated new page
+  Page Faults: 40 | Swap-ins: 0 | Swap-outs: 0
+--- Iteration 3/50 ---
+Page fault at 0x40000: allocated new page
+Page fault at 0x4d000: allocated new page
+Page fault at 0x5a000: allocated new page
+Page fault at 0x67000: allocated new page
+Page fault at 0x74000: allocated new page
+Page fault at 0x81000: allocated new page
+Page fault at 0x8e000: allocated new page
+Page fault at 0x9b000: allocated new page
+Page fault at 0xa8000: allocated new page
+Page fault at 0xb5000: allocated new page
+Page fault at 0xc2000: allocated new page
+Page fault at 0x7000: allocated new page
+Page fault at 0x14000: allocated new page
+Page fault at 0x21000: allocated new page
+Page fault at 0x2e000: allocated new page
+Page fault at 0x3b000: allocated new page
+Page fault at 0x48000: allocated new page
+Page fault at 0x55000: allocated new page
+  Page Faults: 58 | Swap-ins: 0 | Swap-outs: 0
+--- Iteration 4/50 ---
+Page fault at 0x51000: allocated new page
+Page fault at 0x5e000: allocated new page
+Page fault at 0x6b000: allocated new page
+Page fault at 0x78000: allocated new page
+Page fault at 0x85000: allocated new page
+Page fault at 0x92000: allocated new page
+Page fault at 0x9f000: allocated new page
+Page fault at 0xac000: allocated new page
+Page fault at 0xb9000: allocated new page
+Page fault at 0xc6000: allocated new page
+Page fault at 0xb000: allocated new page
+Page fault at 0x18000: allocated new page
+Page fault at 0x25000: allocated new page
+Page fault at 0x32000: allocated new page
+Page fault at 0x3f000: allocated new page
+Page fault at 0x4c000: allocated new page
+Page fault at 0x59000: allocated new page
+Page fault at 0x66000: allocated new page
+  Page Faults: 76 | Swap-ins: 0 | Swap-outs: 0
+--- Iteration 5/50 ---
+Page fault at 0x62000: allocated new page
+Page fault at 0x6f000: allocated new page
+Page fault at 0x7c000: allocated new page
+Page fault at 0x89000: allocated new page
+Page fault at 0x96000: allocated new page
+Page fault at 0xa3000: allocated new page
+Page fault at 0xb0000: allocated new page
+Page fault at 0xbd000: allocated new page
+Page fault at 0xca000: allocated new page
+Page fault at 0xf000: allocated new page
+Page fault at 0x1c000: allocated new page
+Page fault at 0x29000: allocated new page
+Page fault at 0x36000: allocated new page
+Page fault at 0x43000: allocated new page
+Page fault at 0x50000: allocated new page
+Page fault at 0x5d000: allocated new page
+Page fault at 0x6a000: allocated new page
+Page fault at 0x77000: allocated new page
+  Page Faults: 94 | Swap-ins: 0 | Swap-outs: 0
+--- Iteration 6/50 ---
+Page fault at 0x73000: allocated new page
+Page fault at 0x80000: allocated new page
+Page fault at 0x8d000: allocated new page
+Page fault at 0x9a000: allocated new page
+Page fault at 0xa7000: allocated new page
+Page fault at 0xb4000: allocated new page
+Page fault at 0xc1000: allocated new page
+Page fault at 0x6000: allocated new page
+Page fault at 0x13000: allocated new page
+Page fault at 0x20000: allocated new page
+Page fault at 0x2d000: allocated new page
+Page fault at 0x3a000: allocated new page
+Page fault at 0x47000: allocated new page
+Page fault at 0x54000: allocated new page
+Page fault at 0x61000: allocated new page
+Page fault at 0x6e000: allocated new page
+Page fault at 0x7b000: allocated new page
+Page fault at 0x88000: allocated new page
+  Page Faults: 112 | Swap-ins: 0 | Swap-outs: 0
+--- Iteration 7/50 ---
+Page fault at 0x84000: allocated new page
+Page fault at 0x91000: allocated new page
+Page fault at 0x9e000: allocated new page
+Page fault at 0xab000: allocated new page
+Page fault at 0xb8000: allocated new page
+Page fault at 0xc5000: allocated new page
+Page fault at 0xa000: allocated new page
+Page fault at 0x17000: allocated new page
+Page fault at 0x24000: allocated new page
+Page fault at 0x31000: allocated new page
+Page fault at 0x3e000: allocated new page
+Page fault at 0x4b000: allocated new page
+Page fault at 0x58000: allocated new page
+Page fault at 0x65000: allocated new page
+Page fault at 0x72000: allocated new page
+Page fault at 0x7f000: allocated new page
+Page fault at 0x8c000: allocated new page
+Page fault at 0x99000: allocated new page
+  Page Faults: 130 | Swap-ins: 0 | Swap-outs: 0
+--- Iteration 8/50 ---
+Page fault at 0x95000: allocated new page
+Page fault at 0xa2000: allocated new page
+Page fault at 0xaf000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xa2000
+Page fault at 0xaf000: allocated new page
+Page fault at 0xbc000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xaf000
+Page fault at 0xbc000: allocated new page
+Page fault at 0xc9000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xbc000
+Page fault at 0xc9000: allocated new page
+Page fault at 0xe000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xc9000
+Page fault at 0xe000: allocated new page
+Page fault at 0x1b000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xe000
+Page fault at 0x1b000: allocated new page
+Page fault at 0x28000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x1b000
+Page fault at 0x28000: allocated new page
+Page fault at 0x35000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x28000
+Page fault at 0x35000: allocated new page
+Page fault at 0x42000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x35000
+Page fault at 0x42000: allocated new page
+Page fault at 0x4f000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x42000
+Page fault at 0x4f000: allocated new page
+Page fault at 0x5c000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x4f000
+Page fault at 0x5c000: allocated new page
+Page fault at 0x69000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x5c000
+Page fault at 0x69000: allocated new page
+Page fault at 0x76000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x69000
+Page fault at 0x76000: allocated new page
+Page fault at 0x83000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x76000
+Page fault at 0x83000: allocated new page
+Page fault at 0x90000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x83000
+Page fault at 0x90000: allocated new page
+Page fault at 0x9d000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x90000
+Page fault at 0x9d000: allocated new page
+Page fault at 0xaa000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x9d000
+Page fault at 0xaa000: allocated new page
+  Page Faults: 148 | Swap-ins: 0 | Swap-outs: 16
+--- Iteration 9/50 ---
+Page fault at 0xa6000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa6000: allocated new page
+Page fault at 0xb3000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xa6000
+Page fault at 0xb3000: allocated new page
+Page fault at 0xc0000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xb3000
+Page fault at 0xc0000: allocated new page
+Page fault at 0x5000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xc0000
+Page fault at 0x5000: allocated new page
+Page fault at 0x12000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x5000
+Page fault at 0x12000: allocated new page
+Page fault at 0x1f000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x12000
+Page fault at 0x1f000: allocated new page
+Page fault at 0x2c000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x1f000
+Page fault at 0x2c000: allocated new page
+Page fault at 0x39000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x2c000
+Page fault at 0x39000: allocated new page
+Page fault at 0x46000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x39000
+Page fault at 0x46000: allocated new page
+Page fault at 0x53000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x46000
+Page fault at 0x53000: allocated new page
+Page fault at 0x60000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x53000
+Page fault at 0x60000: allocated new page
+Page fault at 0x6d000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x60000
+Page fault at 0x6d000: allocated new page
+Page fault at 0x7a000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x6d000
+Page fault at 0x7a000: allocated new page
+Page fault at 0x87000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x7a000
+Page fault at 0x87000: allocated new page
+Page fault at 0x94000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x87000
+Page fault at 0x94000: allocated new page
+Page fault at 0xa1000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x94000
+Page fault at 0xa1000: allocated new page
+Page fault at 0xae000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xa1000
+Page fault at 0xae000: allocated new page
+Page fault at 0xbb000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xae000
+Page fault at 0xbb000: allocated new page
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xbb000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 168 | Swap-ins: 1 | Swap-outs: 35
+--- Iteration 10/50 ---
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Page fault at 0xb7000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x9d000
+Page fault at 0xb7000: allocated new page
+Page fault at 0xc4000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xb7000
+Page fault at 0xc4000: allocated new page
+Page fault at 0x9000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xc4000
+Page fault at 0x9000: allocated new page
+Page fault at 0x16000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x9000
+Page fault at 0x16000: allocated new page
+Page fault at 0x23000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x16000
+Page fault at 0x23000: allocated new page
+Page fault at 0x30000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x23000
+Page fault at 0x30000: allocated new page
+Page fault at 0x3d000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x30000
+Page fault at 0x3d000: allocated new page
+Page fault at 0x4a000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x3d000
+Page fault at 0x4a000: allocated new page
+Page fault at 0x57000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x4a000
+Page fault at 0x57000: allocated new page
+Page fault at 0x64000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x57000
+Page fault at 0x64000: allocated new page
+Page fault at 0x71000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x64000
+Page fault at 0x71000: allocated new page
+Page fault at 0x7e000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x71000
+Page fault at 0x7e000: allocated new page
+Page fault at 0x8b000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x7e000
+Page fault at 0x8b000: allocated new page
+Page fault at 0x98000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x8b000
+Page fault at 0x98000: allocated new page
+Page fault at 0xa5000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x98000
+Page fault at 0xa5000: allocated new page
+Page fault at 0xb2000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xa5000
+Page fault at 0xb2000: allocated new page
+Page fault at 0xbf000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xb2000
+Page fault at 0xbf000: allocated new page
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 189 | Swap-ins: 3 | Swap-outs: 54
+--- Iteration 11/50 ---
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Evicting MRU page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Page fault at 0xc8000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xbb000
+Page fault at 0xc8000: allocated new page
+Page fault at 0xd000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xc8000
+Page fault at 0xd000: allocated new page
+Page fault at 0x1a000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xd000
+Page fault at 0x1a000: allocated new page
+Page fault at 0x27000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x1a000
+Page fault at 0x27000: allocated new page
+Page fault at 0x34000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x27000
+Page fault at 0x34000: allocated new page
+Page fault at 0x41000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x34000
+Page fault at 0x41000: allocated new page
+Page fault at 0x4e000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x41000
+Page fault at 0x4e000: allocated new page
+Page fault at 0x5b000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x4e000
+Page fault at 0x5b000: allocated new page
+Page fault at 0x68000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x5b000
+Page fault at 0x68000: allocated new page
+Page fault at 0x75000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x68000
+Page fault at 0x75000: allocated new page
+Page fault at 0x82000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x75000
+Page fault at 0x82000: allocated new page
+Page fault at 0x8f000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x82000
+Page fault at 0x8f000: allocated new page
+Page fault at 0x9c000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x8f000
+Page fault at 0x9c000: allocated new page
+Page fault at 0xa9000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0x9c000
+Page fault at 0xa9000: allocated new page
+Page fault at 0xb6000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xa9000
+Page fault at 0xb6000: allocated new page
+Page fault at 0xc3000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xb6000
+Page fault at 0xc3000: allocated new page
+Page fault at 0x8000: out of memory, requesting swap-out
+Evicting MRU page: PID=5, VA=0xc3000
+Page fault at 0x8000: allocated new page
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 212 | Swap-ins: 6 | Swap-outs: 74
+
+  Current MRU List:
+=== MRU List (Most Recent -> Least Recent) ===
+  [0] PID=5, VA=0x3000
+  [1] PID=5, VA=0xaa000
+  [2] PID=5, VA=0x95000
+  [3] PID=5, VA=0x99000
+  [4] PID=5, VA=0x8c000
+  [5] PID=5, VA=0x7f000
+  [6] PID=5, VA=0x72000
+  [7] PID=5, VA=0x65000
+  [8] PID=5, VA=0x58000
+  [9] PID=5, VA=0x4b000
+  [10] PID=5, VA=0x3e000
+  [11] PID=5, VA=0x31000
+  [12] PID=5, VA=0x24000
+  [13] PID=5, VA=0x17000
+  [14] PID=5, VA=0xa000
+  [15] PID=5, VA=0xc5000
+  [16] PID=5, VA=0xb8000
+  [17] PID=5, VA=0xab000
+  [18] PID=5, VA=0x9e000
+  [19] PID=5, VA=0x91000
+  [20] PID=5, VA=0x84000
+  [21] PID=5, VA=0x88000
+  [22] PID=5, VA=0x7b000
+  [23] PID=5, VA=0x6e000
+  [24] PID=5, VA=0x61000
+  [25] PID=5, VA=0x54000
+  [26] PID=5, VA=0x47000
+  [27] PID=5, VA=0x3a000
+  [28] PID=5, VA=0x2d000
+  [29] PID=5, VA=0x20000
+  [30] PID=5, VA=0x13000
+  [31] PID=5, VA=0x6000
+  [32] PID=5, VA=0xc1000
+  [33] PID=5, VA=0xb4000
+  [34] PID=5, VA=0xa7000
+  [35] PID=5, VA=0x9a000
+  [36] PID=5, VA=0x8d000
+  [37] PID=5, VA=0x80000
+  [38] PID=5, VA=0x73000
+  [39] PID=5, VA=0x77000
+  [40] PID=5, VA=0x6a000
+  [41] PID=5, VA=0x5d000
+  [42] PID=5, VA=0x50000
+  [43] PID=5, VA=0x43000
+  [44] PID=5, VA=0x36000
+  [45] PID=5, VA=0x29000
+  [46] PID=5, VA=0x1c000
+  [47] PID=5, VA=0xf000
+  [48] PID=5, VA=0xca000
+  [49] PID=5, VA=0xbd000
+  [50] PID=5, VA=0xb0000
+  [51] PID=5, VA=0xa3000
+  [52] PID=5, VA=0x96000
+  [53] PID=5, VA=0x89000
+  [54] PID=5, VA=0x7c000
+  [55] PID=5, VA=0x6f000
+  [56] PID=5, VA=0x62000
+  [57] PID=5, VA=0x66000
+  [58] PID=5, VA=0x59000
+  [59] PID=5, VA=0x4c000
+  [60] PID=5, VA=0x3f000
+  [61] PID=5, VA=0x32000
+  [62] PID=5, VA=0x25000
+  [63] PID=5, VA=0x18000
+  [64] PID=5, VA=0xb000
+  [65] PID=5, VA=0xc6000
+  [66] PID=5, VA=0xb9000
+  [67] PID=5, VA=0xac000
+  [68] PID=5, VA=0x9f000
+  [69] PID=5, VA=0x92000
+  [70] PID=5, VA=0x85000
+  [71] PID=5, VA=0x78000
+  [72] PID=5, VA=0x6b000
+  [73] PID=5, VA=0x5e000
+  [74] PID=5, VA=0x51000
+  [75] PID=5, VA=0x55000
+  [76] PID=5, VA=0x48000
+  [77] PID=5, VA=0x3b000
+  [78] PID=5, VA=0x2e000
+  [79] PID=5, VA=0x21000
+  [80] PID=5, VA=0x14000
+  [81] PID=5, VA=0x7000
+  [82] PID=5, VA=0xc2000
+  [83] PID=5, VA=0xb5000
+  [84] PID=5, VA=0xa8000
+  [85] PID=5, VA=0x9b000
+  [86] PID=5, VA=0x8e000
+  [87] PID=5, VA=0x81000
+  [88] PID=5, VA=0x74000
+  [89] PID=5, VA=0x67000
+  [90] PID=5, VA=0x5a000
+  [91] PID=5, VA=0x4d000
+  [92] PID=5, VA=0x40000
+  [93] PID=5, VA=0x44000
+  [94] PID=5, VA=0x37000
+  [95] PID=5, VA=0x2a000
+  [96] PID=5, VA=0x1d000
+  [97] PID=5, VA=0x10000
+  [98] PID=5, VA=0xcb000
+  [99] PID=5, VA=0xbe000
+  [100] PID=5, VA=0xb1000
+  [101] PID=5, VA=0xa4000
+  [102] PID=5, VA=0x97000
+  [103] PID=5, VA=0x8a000
+  [104] PID=5, VA=0x7d000
+  [105] PID=5, VA=0x70000
+  [106] PID=5, VA=0x63000
+  [107] PID=5, VA=0x56000
+  [108] PID=5, VA=0x49000
+  [109] PID=5, VA=0x3c000
+  [110] PID=5, VA=0x2f000
+  [111] PID=5, VA=0x22000
+  [112] PID=5, VA=0x15000
+  [113] PID=5, VA=0x33000
+  [114] PID=5, VA=0x26000
+  [115] PID=5, VA=0x19000
+  [116] PID=5, VA=0xc000
+  [117] PID=5, VA=0xc7000
+  [118] PID=5, VA=0xba000
+  [119] PID=5, VA=0xad000
+  [120] PID=5, VA=0xa0000
+  [121] PID=5, VA=0x93000
+  [122] PID=5, VA=0x86000
+  [123] PID=5, VA=0x79000
+  [124] PID=5, VA=0x6c000
+  [125] PID=5, VA=0x5f000
+  [126] PID=5, VA=0x52000
+  [127] PID=5, VA=0x45000
+  [128] PID=5, VA=0x38000
+  [129] PID=5, VA=0x2b000
+  [130] PID=5, VA=0x1e000
+  [131] PID=5, VA=0x11000
+  [132] PID=5, VA=0x4000
+  [133] PID=4, VA=0x4000
+  [134] PID=4, VA=0x1000
+  [135] PID=1, VA=0x3000
+Total pages in MRU list: 136
+
+--- Iteration 12/50 ---
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 216 | Swap-ins: 8 | Swap-outs: 76
+--- Iteration 13/50 ---
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 220 | Swap-ins: 10 | Swap-outs: 78
+--- Iteration 14/50 ---
+  Page Faults: 220 | Swap-ins: 10 | Swap-outs: 78
+--- Iteration 15/50 ---
+  Page Faults: 220 | Swap-ins: 10 | Swap-outs: 78
+--- Iteration 16/50 ---
+  Page Faults: 220 | Swap-ins: 10 | Swap-outs: 78
+--- Iteration 17/50 ---
+  Page Faults: 220 | Swap-ins: 10 | Swap-outs: 78
+--- Iteration 18/50 ---
+  Page Faults: 220 | Swap-ins: 10 | Swap-outs: 78
+--- Iteration 19/50 ---
+Page fault at 0xa2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa2000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa2000
+Page fault at 0xaf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xaf000
+Evicting MRU page: PID=5, VA=0xa2000
+Page fault at 0xaf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xaf000
+Page fault at 0xbc000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbc000
+Evicting MRU page: PID=5, VA=0xaf000
+Page fault at 0xbc000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbc000
+Page fault at 0xc9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc9000
+Evicting MRU page: PID=5, VA=0xbc000
+Page fault at 0xc9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc9000
+Page fault at 0xe000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xe000
+Evicting MRU page: PID=5, VA=0xc9000
+Page fault at 0xe000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xe000
+Page fault at 0x1b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1b000
+Evicting MRU page: PID=5, VA=0xe000
+Page fault at 0x1b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1b000
+Page fault at 0x28000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x28000
+Evicting MRU page: PID=5, VA=0x1b000
+Page fault at 0x28000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x28000
+Page fault at 0x35000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x35000
+Evicting MRU page: PID=5, VA=0x28000
+Page fault at 0x35000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x35000
+Page fault at 0x42000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x42000
+Evicting MRU page: PID=5, VA=0x35000
+Page fault at 0x42000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x42000
+Page fault at 0x4f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4f000
+Evicting MRU page: PID=5, VA=0x42000
+Page fault at 0x4f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4f000
+Page fault at 0x5c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5c000
+Evicting MRU page: PID=5, VA=0x4f000
+Page fault at 0x5c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5c000
+Page fault at 0x69000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x69000
+Evicting MRU page: PID=5, VA=0x5c000
+Page fault at 0x69000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x69000
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Evicting MRU page: PID=5, VA=0x69000
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Evicting MRU page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Evicting MRU page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Evicting MRU page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x9d000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 254 | Swap-ins: 27 | Swap-outs: 95
+--- Iteration 20/50 ---
+Page fault at 0xa6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa6000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa6000
+Page fault at 0xb3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb3000
+Evicting MRU page: PID=5, VA=0xa6000
+Page fault at 0xb3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb3000
+Page fault at 0xc0000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc0000
+Evicting MRU page: PID=5, VA=0xb3000
+Page fault at 0xc0000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc0000
+Page fault at 0x5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5000
+Evicting MRU page: PID=5, VA=0xc0000
+Page fault at 0x5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5000
+Page fault at 0x12000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x12000
+Evicting MRU page: PID=5, VA=0x5000
+Page fault at 0x12000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x12000
+Page fault at 0x1f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1f000
+Evicting MRU page: PID=5, VA=0x12000
+Page fault at 0x1f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1f000
+Page fault at 0x2c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x2c000
+Evicting MRU page: PID=5, VA=0x1f000
+Page fault at 0x2c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x2c000
+Page fault at 0x39000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x39000
+Evicting MRU page: PID=5, VA=0x2c000
+Page fault at 0x39000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x39000
+Page fault at 0x46000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x46000
+Evicting MRU page: PID=5, VA=0x39000
+Page fault at 0x46000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x46000
+Page fault at 0x53000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x53000
+Evicting MRU page: PID=5, VA=0x46000
+Page fault at 0x53000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x53000
+Page fault at 0x60000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x60000
+Evicting MRU page: PID=5, VA=0x53000
+Page fault at 0x60000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x60000
+Page fault at 0x6d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x6d000
+Evicting MRU page: PID=5, VA=0x60000
+Page fault at 0x6d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x6d000
+Page fault at 0x7a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7a000
+Evicting MRU page: PID=5, VA=0x6d000
+Page fault at 0x7a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7a000
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Evicting MRU page: PID=5, VA=0x7a000
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Evicting MRU page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Evicting MRU page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Evicting MRU page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xae000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 290 | Swap-ins: 45 | Swap-outs: 113
+--- Iteration 21/50 ---
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Evicting MRU page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Page fault at 0xb7000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb7000
+Evicting MRU page: PID=5, VA=0x9d000
+Page fault at 0xb7000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb7000
+Page fault at 0xc4000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc4000
+Evicting MRU page: PID=5, VA=0xb7000
+Page fault at 0xc4000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc4000
+Page fault at 0x9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9000
+Evicting MRU page: PID=5, VA=0xc4000
+Page fault at 0x9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9000
+Page fault at 0x16000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x16000
+Evicting MRU page: PID=5, VA=0x9000
+Page fault at 0x16000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x16000
+Page fault at 0x23000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x23000
+Evicting MRU page: PID=5, VA=0x16000
+Page fault at 0x23000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x23000
+Page fault at 0x30000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x30000
+Evicting MRU page: PID=5, VA=0x23000
+Page fault at 0x30000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x30000
+Page fault at 0x3d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3d000
+Evicting MRU page: PID=5, VA=0x30000
+Page fault at 0x3d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3d000
+Page fault at 0x4a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4a000
+Evicting MRU page: PID=5, VA=0x3d000
+Page fault at 0x4a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4a000
+Page fault at 0x57000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x57000
+Evicting MRU page: PID=5, VA=0x4a000
+Page fault at 0x57000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x57000
+Page fault at 0x64000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x64000
+Evicting MRU page: PID=5, VA=0x57000
+Page fault at 0x64000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x64000
+Page fault at 0x71000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x71000
+Evicting MRU page: PID=5, VA=0x64000
+Page fault at 0x71000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x71000
+Page fault at 0x7e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7e000
+Evicting MRU page: PID=5, VA=0x71000
+Page fault at 0x7e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7e000
+Page fault at 0x8b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8b000
+Evicting MRU page: PID=5, VA=0x7e000
+Page fault at 0x8b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8b000
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Evicting MRU page: PID=5, VA=0x8b000
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Evicting MRU page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Evicting MRU page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Evicting MRU page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 330 | Swap-ins: 65 | Swap-outs: 133
+
+  Current MRU List:
+=== MRU List (Most Recent -> Least Recent) ===
+  [0] PID=5, VA=0x3000
+  [1] PID=5, VA=0xaa000
+  [2] PID=5, VA=0x95000
+  [3] PID=5, VA=0x99000
+  [4] PID=5, VA=0x8c000
+  [5] PID=5, VA=0x7f000
+  [6] PID=5, VA=0x72000
+  [7] PID=5, VA=0x65000
+  [8] PID=5, VA=0x58000
+  [9] PID=5, VA=0x4b000
+  [10] PID=5, VA=0x3e000
+  [11] PID=5, VA=0x31000
+  [12] PID=5, VA=0x24000
+  [13] PID=5, VA=0x17000
+  [14] PID=5, VA=0xa000
+  [15] PID=5, VA=0xc5000
+  [16] PID=5, VA=0xb8000
+  [17] PID=5, VA=0xab000
+  [18] PID=5, VA=0x9e000
+  [19] PID=5, VA=0x91000
+  [20] PID=5, VA=0x84000
+  [21] PID=5, VA=0x88000
+  [22] PID=5, VA=0x7b000
+  [23] PID=5, VA=0x6e000
+  [24] PID=5, VA=0x61000
+  [25] PID=5, VA=0x54000
+  [26] PID=5, VA=0x47000
+  [27] PID=5, VA=0x3a000
+  [28] PID=5, VA=0x2d000
+  [29] PID=5, VA=0x20000
+  [30] PID=5, VA=0x13000
+  [31] PID=5, VA=0x6000
+  [32] PID=5, VA=0xc1000
+  [33] PID=5, VA=0xb4000
+  [34] PID=5, VA=0xa7000
+  [35] PID=5, VA=0x9a000
+  [36] PID=5, VA=0x8d000
+  [37] PID=5, VA=0x80000
+  [38] PID=5, VA=0x73000
+  [39] PID=5, VA=0x77000
+  [40] PID=5, VA=0x6a000
+  [41] PID=5, VA=0x5d000
+  [42] PID=5, VA=0x50000
+  [43] PID=5, VA=0x43000
+  [44] PID=5, VA=0x36000
+  [45] PID=5, VA=0x29000
+  [46] PID=5, VA=0x1c000
+  [47] PID=5, VA=0xf000
+  [48] PID=5, VA=0xca000
+  [49] PID=5, VA=0xbd000
+  [50] PID=5, VA=0xb0000
+  [51] PID=5, VA=0xa3000
+  [52] PID=5, VA=0x96000
+  [53] PID=5, VA=0x89000
+  [54] PID=5, VA=0x7c000
+  [55] PID=5, VA=0x6f000
+  [56] PID=5, VA=0x62000
+  [57] PID=5, VA=0x66000
+  [58] PID=5, VA=0x59000
+  [59] PID=5, VA=0x4c000
+  [60] PID=5, VA=0x3f000
+  [61] PID=5, VA=0x32000
+  [62] PID=5, VA=0x25000
+  [63] PID=5, VA=0x18000
+  [64] PID=5, VA=0xb000
+  [65] PID=5, VA=0xc6000
+  [66] PID=5, VA=0xb9000
+  [67] PID=5, VA=0xac000
+  [68] PID=5, VA=0x9f000
+  [69] PID=5, VA=0x92000
+  [70] PID=5, VA=0x85000
+  [71] PID=5, VA=0x78000
+  [72] PID=5, VA=0x6b000
+  [73] PID=5, VA=0x5e000
+  [74] PID=5, VA=0x51000
+  [75] PID=5, VA=0x55000
+  [76] PID=5, VA=0x48000
+  [77] PID=5, VA=0x3b000
+  [78] PID=5, VA=0x2e000
+  [79] PID=5, VA=0x21000
+  [80] PID=5, VA=0x14000
+  [81] PID=5, VA=0x7000
+  [82] PID=5, VA=0xc2000
+  [83] PID=5, VA=0xb5000
+  [84] PID=5, VA=0xa8000
+  [85] PID=5, VA=0x9b000
+  [86] PID=5, VA=0x8e000
+  [87] PID=5, VA=0x81000
+  [88] PID=5, VA=0x74000
+  [89] PID=5, VA=0x67000
+  [90] PID=5, VA=0x5a000
+  [91] PID=5, VA=0x4d000
+  [92] PID=5, VA=0x40000
+  [93] PID=5, VA=0x44000
+  [94] PID=5, VA=0x37000
+  [95] PID=5, VA=0x2a000
+  [96] PID=5, VA=0x1d000
+  [97] PID=5, VA=0x10000
+  [98] PID=5, VA=0xcb000
+  [99] PID=5, VA=0xbe000
+  [100] PID=5, VA=0xb1000
+  [101] PID=5, VA=0xa4000
+  [102] PID=5, VA=0x97000
+  [103] PID=5, VA=0x8a000
+  [104] PID=5, VA=0x7d000
+  [105] PID=5, VA=0x70000
+  [106] PID=5, VA=0x63000
+  [107] PID=5, VA=0x56000
+  [108] PID=5, VA=0x49000
+  [109] PID=5, VA=0x3c000
+  [110] PID=5, VA=0x2f000
+  [111] PID=5, VA=0x22000
+  [112] PID=5, VA=0x15000
+  [113] PID=5, VA=0x33000
+  [114] PID=5, VA=0x26000
+  [115] PID=5, VA=0x19000
+  [116] PID=5, VA=0xc000
+  [117] PID=5, VA=0xc7000
+  [118] PID=5, VA=0xba000
+  [119] PID=5, VA=0xad000
+  [120] PID=5, VA=0xa0000
+  [121] PID=5, VA=0x93000
+  [122] PID=5, VA=0x86000
+  [123] PID=5, VA=0x79000
+  [124] PID=5, VA=0x6c000
+  [125] PID=5, VA=0x5f000
+  [126] PID=5, VA=0x52000
+  [127] PID=5, VA=0x45000
+  [128] PID=5, VA=0x38000
+  [129] PID=5, VA=0x2b000
+  [130] PID=5, VA=0x1e000
+  [131] PID=5, VA=0x11000
+  [132] PID=5, VA=0x4000
+  [133] PID=4, VA=0x4000
+  [134] PID=4, VA=0x1000
+  [135] PID=1, VA=0x3000
+Total pages in MRU list: 136
+
+--- Iteration 22/50 ---
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Evicting MRU page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Evicting MRU page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Page fault at 0xc8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc8000
+Evicting MRU page: PID=5, VA=0xbb000
+Page fault at 0xc8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc8000
+Page fault at 0xd000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xd000
+Evicting MRU page: PID=5, VA=0xc8000
+Page fault at 0xd000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xd000
+Page fault at 0x1a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1a000
+Evicting MRU page: PID=5, VA=0xd000
+Page fault at 0x1a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1a000
+Page fault at 0x27000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x27000
+Evicting MRU page: PID=5, VA=0x1a000
+Page fault at 0x27000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x27000
+Page fault at 0x34000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x34000
+Evicting MRU page: PID=5, VA=0x27000
+Page fault at 0x34000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x34000
+Page fault at 0x41000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x41000
+Evicting MRU page: PID=5, VA=0x34000
+Page fault at 0x41000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x41000
+Page fault at 0x4e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4e000
+Evicting MRU page: PID=5, VA=0x41000
+Page fault at 0x4e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4e000
+Page fault at 0x5b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5b000
+Evicting MRU page: PID=5, VA=0x4e000
+Page fault at 0x5b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5b000
+Page fault at 0x68000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x68000
+Evicting MRU page: PID=5, VA=0x5b000
+Page fault at 0x68000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x68000
+Page fault at 0x75000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x75000
+Evicting MRU page: PID=5, VA=0x68000
+Page fault at 0x75000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x75000
+Page fault at 0x82000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x82000
+Evicting MRU page: PID=5, VA=0x75000
+Page fault at 0x82000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x82000
+Page fault at 0x8f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8f000
+Evicting MRU page: PID=5, VA=0x82000
+Page fault at 0x8f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8f000
+Page fault at 0x9c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9c000
+Evicting MRU page: PID=5, VA=0x8f000
+Page fault at 0x9c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9c000
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Evicting MRU page: PID=5, VA=0x9c000
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Evicting MRU page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Evicting MRU page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Evicting MRU page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 372 | Swap-ins: 86 | Swap-outs: 154
+--- Iteration 23/50 ---
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Evicting MRU page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 378 | Swap-ins: 89 | Swap-outs: 157
+--- Iteration 24/50 ---
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Evicting MRU page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 384 | Swap-ins: 92 | Swap-outs: 160
+--- Iteration 25/50 ---
+  Page Faults: 384 | Swap-ins: 92 | Swap-outs: 160
+--- Iteration 26/50 ---
+  Page Faults: 384 | Swap-ins: 92 | Swap-outs: 160
+--- Iteration 27/50 ---
+  Page Faults: 384 | Swap-ins: 92 | Swap-outs: 160
+--- Iteration 28/50 ---
+  Page Faults: 384 | Swap-ins: 92 | Swap-outs: 160
+--- Iteration 29/50 ---
+  Page Faults: 384 | Swap-ins: 92 | Swap-outs: 160
+--- Iteration 30/50 ---
+Page fault at 0xa2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa2000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa2000
+Page fault at 0xaf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xaf000
+Evicting MRU page: PID=5, VA=0xa2000
+Page fault at 0xaf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xaf000
+Page fault at 0xbc000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbc000
+Evicting MRU page: PID=5, VA=0xaf000
+Page fault at 0xbc000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbc000
+Page fault at 0xc9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc9000
+Evicting MRU page: PID=5, VA=0xbc000
+Page fault at 0xc9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc9000
+Page fault at 0xe000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xe000
+Evicting MRU page: PID=5, VA=0xc9000
+Page fault at 0xe000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xe000
+Page fault at 0x1b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1b000
+Evicting MRU page: PID=5, VA=0xe000
+Page fault at 0x1b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1b000
+Page fault at 0x28000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x28000
+Evicting MRU page: PID=5, VA=0x1b000
+Page fault at 0x28000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x28000
+Page fault at 0x35000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x35000
+Evicting MRU page: PID=5, VA=0x28000
+Page fault at 0x35000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x35000
+Page fault at 0x42000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x42000
+Evicting MRU page: PID=5, VA=0x35000
+Page fault at 0x42000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x42000
+Page fault at 0x4f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4f000
+Evicting MRU page: PID=5, VA=0x42000
+Page fault at 0x4f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4f000
+Page fault at 0x5c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5c000
+Evicting MRU page: PID=5, VA=0x4f000
+Page fault at 0x5c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5c000
+Page fault at 0x69000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x69000
+Evicting MRU page: PID=5, VA=0x5c000
+Page fault at 0x69000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x69000
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Evicting MRU page: PID=5, VA=0x69000
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Evicting MRU page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Evicting MRU page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x90000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 416 | Swap-ins: 108 | Swap-outs: 176
+--- Iteration 31/50 ---
+Page fault at 0xa6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa6000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa6000
+Page fault at 0xb3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb3000
+Evicting MRU page: PID=5, VA=0xa6000
+Page fault at 0xb3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb3000
+Page fault at 0xc0000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc0000
+Evicting MRU page: PID=5, VA=0xb3000
+Page fault at 0xc0000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc0000
+Page fault at 0x5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5000
+Evicting MRU page: PID=5, VA=0xc0000
+Page fault at 0x5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5000
+Page fault at 0x12000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x12000
+Evicting MRU page: PID=5, VA=0x5000
+Page fault at 0x12000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x12000
+Page fault at 0x1f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1f000
+Evicting MRU page: PID=5, VA=0x12000
+Page fault at 0x1f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1f000
+Page fault at 0x2c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x2c000
+Evicting MRU page: PID=5, VA=0x1f000
+Page fault at 0x2c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x2c000
+Page fault at 0x39000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x39000
+Evicting MRU page: PID=5, VA=0x2c000
+Page fault at 0x39000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x39000
+Page fault at 0x46000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x46000
+Evicting MRU page: PID=5, VA=0x39000
+Page fault at 0x46000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x46000
+Page fault at 0x53000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x53000
+Evicting MRU page: PID=5, VA=0x46000
+Page fault at 0x53000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x53000
+Page fault at 0x60000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x60000
+Evicting MRU page: PID=5, VA=0x53000
+Page fault at 0x60000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x60000
+Page fault at 0x6d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x6d000
+Evicting MRU page: PID=5, VA=0x60000
+Page fault at 0x6d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x6d000
+Page fault at 0x7a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7a000
+Evicting MRU page: PID=5, VA=0x6d000
+Page fault at 0x7a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7a000
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Evicting MRU page: PID=5, VA=0x7a000
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Evicting MRU page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Evicting MRU page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xa1000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 450 | Swap-ins: 125 | Swap-outs: 193
+
+  Current MRU List:
+=== MRU List (Most Recent -> Least Recent) ===
+  [0] PID=5, VA=0x3000
+  [1] PID=5, VA=0xaa000
+  [2] PID=5, VA=0x95000
+  [3] PID=5, VA=0x99000
+  [4] PID=5, VA=0x8c000
+  [5] PID=5, VA=0x7f000
+  [6] PID=5, VA=0x72000
+  [7] PID=5, VA=0x65000
+  [8] PID=5, VA=0x58000
+  [9] PID=5, VA=0x4b000
+  [10] PID=5, VA=0x3e000
+  [11] PID=5, VA=0x31000
+  [12] PID=5, VA=0x24000
+  [13] PID=5, VA=0x17000
+  [14] PID=5, VA=0xa000
+  [15] PID=5, VA=0xc5000
+  [16] PID=5, VA=0xb8000
+  [17] PID=5, VA=0xab000
+  [18] PID=5, VA=0x9e000
+  [19] PID=5, VA=0x91000
+  [20] PID=5, VA=0x84000
+  [21] PID=5, VA=0x88000
+  [22] PID=5, VA=0x7b000
+  [23] PID=5, VA=0x6e000
+  [24] PID=5, VA=0x61000
+  [25] PID=5, VA=0x54000
+  [26] PID=5, VA=0x47000
+  [27] PID=5, VA=0x3a000
+  [28] PID=5, VA=0x2d000
+  [29] PID=5, VA=0x20000
+  [30] PID=5, VA=0x13000
+  [31] PID=5, VA=0x6000
+  [32] PID=5, VA=0xc1000
+  [33] PID=5, VA=0xb4000
+  [34] PID=5, VA=0xa7000
+  [35] PID=5, VA=0x9a000
+  [36] PID=5, VA=0x8d000
+  [37] PID=5, VA=0x80000
+  [38] PID=5, VA=0x73000
+  [39] PID=5, VA=0x77000
+  [40] PID=5, VA=0x6a000
+  [41] PID=5, VA=0x5d000
+  [42] PID=5, VA=0x50000
+  [43] PID=5, VA=0x43000
+  [44] PID=5, VA=0x36000
+  [45] PID=5, VA=0x29000
+  [46] PID=5, VA=0x1c000
+  [47] PID=5, VA=0xf000
+  [48] PID=5, VA=0xca000
+  [49] PID=5, VA=0xbd000
+  [50] PID=5, VA=0xb0000
+  [51] PID=5, VA=0xa3000
+  [52] PID=5, VA=0x96000
+  [53] PID=5, VA=0x89000
+  [54] PID=5, VA=0x7c000
+  [55] PID=5, VA=0x6f000
+  [56] PID=5, VA=0x62000
+  [57] PID=5, VA=0x66000
+  [58] PID=5, VA=0x59000
+  [59] PID=5, VA=0x4c000
+  [60] PID=5, VA=0x3f000
+  [61] PID=5, VA=0x32000
+  [62] PID=5, VA=0x25000
+  [63] PID=5, VA=0x18000
+  [64] PID=5, VA=0xb000
+  [65] PID=5, VA=0xc6000
+  [66] PID=5, VA=0xb9000
+  [67] PID=5, VA=0xac000
+  [68] PID=5, VA=0x9f000
+  [69] PID=5, VA=0x92000
+  [70] PID=5, VA=0x85000
+  [71] PID=5, VA=0x78000
+  [72] PID=5, VA=0x6b000
+  [73] PID=5, VA=0x5e000
+  [74] PID=5, VA=0x51000
+  [75] PID=5, VA=0x55000
+  [76] PID=5, VA=0x48000
+  [77] PID=5, VA=0x3b000
+  [78] PID=5, VA=0x2e000
+  [79] PID=5, VA=0x21000
+  [80] PID=5, VA=0x14000
+  [81] PID=5, VA=0x7000
+  [82] PID=5, VA=0xc2000
+  [83] PID=5, VA=0xb5000
+  [84] PID=5, VA=0xa8000
+  [85] PID=5, VA=0x9b000
+  [86] PID=5, VA=0x8e000
+  [87] PID=5, VA=0x81000
+  [88] PID=5, VA=0x74000
+  [89] PID=5, VA=0x67000
+  [90] PID=5, VA=0x5a000
+  [91] PID=5, VA=0x4d000
+  [92] PID=5, VA=0x40000
+  [93] PID=5, VA=0x44000
+  [94] PID=5, VA=0x37000
+  [95] PID=5, VA=0x2a000
+  [96] PID=5, VA=0x1d000
+  [97] PID=5, VA=0x10000
+  [98] PID=5, VA=0xcb000
+  [99] PID=5, VA=0xbe000
+  [100] PID=5, VA=0xb1000
+  [101] PID=5, VA=0xa4000
+  [102] PID=5, VA=0x97000
+  [103] PID=5, VA=0x8a000
+  [104] PID=5, VA=0x7d000
+  [105] PID=5, VA=0x70000
+  [106] PID=5, VA=0x63000
+  [107] PID=5, VA=0x56000
+  [108] PID=5, VA=0x49000
+  [109] PID=5, VA=0x3c000
+  [110] PID=5, VA=0x2f000
+  [111] PID=5, VA=0x22000
+  [112] PID=5, VA=0x15000
+  [113] PID=5, VA=0x33000
+  [114] PID=5, VA=0x26000
+  [115] PID=5, VA=0x19000
+  [116] PID=5, VA=0xc000
+  [117] PID=5, VA=0xc7000
+  [118] PID=5, VA=0xba000
+  [119] PID=5, VA=0xad000
+  [120] PID=5, VA=0xa0000
+  [121] PID=5, VA=0x93000
+  [122] PID=5, VA=0x86000
+  [123] PID=5, VA=0x79000
+  [124] PID=5, VA=0x6c000
+  [125] PID=5, VA=0x5f000
+  [126] PID=5, VA=0x52000
+  [127] PID=5, VA=0x45000
+  [128] PID=5, VA=0x38000
+  [129] PID=5, VA=0x2b000
+  [130] PID=5, VA=0x1e000
+  [131] PID=5, VA=0x11000
+  [132] PID=5, VA=0x4000
+  [133] PID=4, VA=0x4000
+  [134] PID=4, VA=0x1000
+  [135] PID=1, VA=0x3000
+Total pages in MRU list: 136
+
+--- Iteration 32/50 ---
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Evicting MRU page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Evicting MRU page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Page fault at 0xb7000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb7000
+Evicting MRU page: PID=5, VA=0x9d000
+Page fault at 0xb7000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb7000
+Page fault at 0xc4000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc4000
+Evicting MRU page: PID=5, VA=0xb7000
+Page fault at 0xc4000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc4000
+Page fault at 0x9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9000
+Evicting MRU page: PID=5, VA=0xc4000
+Page fault at 0x9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9000
+Page fault at 0x16000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x16000
+Evicting MRU page: PID=5, VA=0x9000
+Page fault at 0x16000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x16000
+Page fault at 0x23000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x23000
+Evicting MRU page: PID=5, VA=0x16000
+Page fault at 0x23000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x23000
+Page fault at 0x30000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x30000
+Evicting MRU page: PID=5, VA=0x23000
+Page fault at 0x30000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x30000
+Page fault at 0x3d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3d000
+Evicting MRU page: PID=5, VA=0x30000
+Page fault at 0x3d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3d000
+Page fault at 0x4a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4a000
+Evicting MRU page: PID=5, VA=0x3d000
+Page fault at 0x4a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4a000
+Page fault at 0x57000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x57000
+Evicting MRU page: PID=5, VA=0x4a000
+Page fault at 0x57000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x57000
+Page fault at 0x64000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x64000
+Evicting MRU page: PID=5, VA=0x57000
+Page fault at 0x64000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x64000
+Page fault at 0x71000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x71000
+Evicting MRU page: PID=5, VA=0x64000
+Page fault at 0x71000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x71000
+Page fault at 0x7e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7e000
+Evicting MRU page: PID=5, VA=0x71000
+Page fault at 0x7e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7e000
+Page fault at 0x8b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8b000
+Evicting MRU page: PID=5, VA=0x7e000
+Page fault at 0x8b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8b000
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Evicting MRU page: PID=5, VA=0x8b000
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Evicting MRU page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Evicting MRU page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xb2000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 490 | Swap-ins: 145 | Swap-outs: 213
+--- Iteration 33/50 ---
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Evicting MRU page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Evicting MRU page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Evicting MRU page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Page fault at 0xc8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc8000
+Evicting MRU page: PID=5, VA=0xbb000
+Page fault at 0xc8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc8000
+Page fault at 0xd000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xd000
+Evicting MRU page: PID=5, VA=0xc8000
+Page fault at 0xd000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xd000
+Page fault at 0x1a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1a000
+Evicting MRU page: PID=5, VA=0xd000
+Page fault at 0x1a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1a000
+Page fault at 0x27000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x27000
+Evicting MRU page: PID=5, VA=0x1a000
+Page fault at 0x27000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x27000
+Page fault at 0x34000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x34000
+Evicting MRU page: PID=5, VA=0x27000
+Page fault at 0x34000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x34000
+Page fault at 0x41000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x41000
+Evicting MRU page: PID=5, VA=0x34000
+Page fault at 0x41000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x41000
+Page fault at 0x4e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4e000
+Evicting MRU page: PID=5, VA=0x41000
+Page fault at 0x4e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4e000
+Page fault at 0x5b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5b000
+Evicting MRU page: PID=5, VA=0x4e000
+Page fault at 0x5b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5b000
+Page fault at 0x68000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x68000
+Evicting MRU page: PID=5, VA=0x5b000
+Page fault at 0x68000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x68000
+Page fault at 0x75000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x75000
+Evicting MRU page: PID=5, VA=0x68000
+Page fault at 0x75000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x75000
+Page fault at 0x82000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x82000
+Evicting MRU page: PID=5, VA=0x75000
+Page fault at 0x82000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x82000
+Page fault at 0x8f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8f000
+Evicting MRU page: PID=5, VA=0x82000
+Page fault at 0x8f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8f000
+Page fault at 0x9c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9c000
+Evicting MRU page: PID=5, VA=0x8f000
+Page fault at 0x9c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9c000
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Evicting MRU page: PID=5, VA=0x9c000
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Evicting MRU page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Evicting MRU page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xc3000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 532 | Swap-ins: 166 | Swap-outs: 234
+--- Iteration 34/50 ---
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Evicting MRU page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Evicting MRU page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 540 | Swap-ins: 170 | Swap-outs: 238
+--- Iteration 35/50 ---
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Evicting MRU page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Evicting MRU page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 548 | Swap-ins: 174 | Swap-outs: 242
+--- Iteration 36/50 ---
+  Page Faults: 548 | Swap-ins: 174 | Swap-outs: 242
+--- Iteration 37/50 ---
+  Page Faults: 548 | Swap-ins: 174 | Swap-outs: 242
+--- Iteration 38/50 ---
+  Page Faults: 548 | Swap-ins: 174 | Swap-outs: 242
+--- Iteration 39/50 ---
+  Page Faults: 548 | Swap-ins: 174 | Swap-outs: 242
+--- Iteration 40/50 ---
+  Page Faults: 548 | Swap-ins: 174 | Swap-outs: 242
+--- Iteration 41/50 ---
+Page fault at 0xa2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa2000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa2000
+Page fault at 0xaf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xaf000
+Evicting MRU page: PID=5, VA=0xa2000
+Page fault at 0xaf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xaf000
+Page fault at 0xbc000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbc000
+Evicting MRU page: PID=5, VA=0xaf000
+Page fault at 0xbc000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbc000
+Page fault at 0xc9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc9000
+Evicting MRU page: PID=5, VA=0xbc000
+Page fault at 0xc9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc9000
+Page fault at 0xe000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xe000
+Evicting MRU page: PID=5, VA=0xc9000
+Page fault at 0xe000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xe000
+Page fault at 0x1b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1b000
+Evicting MRU page: PID=5, VA=0xe000
+Page fault at 0x1b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1b000
+Page fault at 0x28000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x28000
+Evicting MRU page: PID=5, VA=0x1b000
+Page fault at 0x28000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x28000
+Page fault at 0x35000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x35000
+Evicting MRU page: PID=5, VA=0x28000
+Page fault at 0x35000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x35000
+Page fault at 0x42000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x42000
+Evicting MRU page: PID=5, VA=0x35000
+Page fault at 0x42000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x42000
+Page fault at 0x4f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4f000
+Evicting MRU page: PID=5, VA=0x42000
+Page fault at 0x4f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4f000
+Page fault at 0x5c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5c000
+Evicting MRU page: PID=5, VA=0x4f000
+Page fault at 0x5c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5c000
+Page fault at 0x69000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x69000
+Evicting MRU page: PID=5, VA=0x5c000
+Page fault at 0x69000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x69000
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Evicting MRU page: PID=5, VA=0x69000
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Evicting MRU page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x83000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 578 | Swap-ins: 189 | Swap-outs: 257
+
+  Current MRU List:
+=== MRU List (Most Recent -> Least Recent) ===
+  [0] PID=5, VA=0x3000
+  [1] PID=5, VA=0xaa000
+  [2] PID=5, VA=0x95000
+  [3] PID=5, VA=0x99000
+  [4] PID=5, VA=0x8c000
+  [5] PID=5, VA=0x7f000
+  [6] PID=5, VA=0x72000
+  [7] PID=5, VA=0x65000
+  [8] PID=5, VA=0x58000
+  [9] PID=5, VA=0x4b000
+  [10] PID=5, VA=0x3e000
+  [11] PID=5, VA=0x31000
+  [12] PID=5, VA=0x24000
+  [13] PID=5, VA=0x17000
+  [14] PID=5, VA=0xa000
+  [15] PID=5, VA=0xc5000
+  [16] PID=5, VA=0xb8000
+  [17] PID=5, VA=0xab000
+  [18] PID=5, VA=0x9e000
+  [19] PID=5, VA=0x91000
+  [20] PID=5, VA=0x84000
+  [21] PID=5, VA=0x88000
+  [22] PID=5, VA=0x7b000
+  [23] PID=5, VA=0x6e000
+  [24] PID=5, VA=0x61000
+  [25] PID=5, VA=0x54000
+  [26] PID=5, VA=0x47000
+  [27] PID=5, VA=0x3a000
+  [28] PID=5, VA=0x2d000
+  [29] PID=5, VA=0x20000
+  [30] PID=5, VA=0x13000
+  [31] PID=5, VA=0x6000
+  [32] PID=5, VA=0xc1000
+  [33] PID=5, VA=0xb4000
+  [34] PID=5, VA=0xa7000
+  [35] PID=5, VA=0x9a000
+  [36] PID=5, VA=0x8d000
+  [37] PID=5, VA=0x80000
+  [38] PID=5, VA=0x73000
+  [39] PID=5, VA=0x77000
+  [40] PID=5, VA=0x6a000
+  [41] PID=5, VA=0x5d000
+  [42] PID=5, VA=0x50000
+  [43] PID=5, VA=0x43000
+  [44] PID=5, VA=0x36000
+  [45] PID=5, VA=0x29000
+  [46] PID=5, VA=0x1c000
+  [47] PID=5, VA=0xf000
+  [48] PID=5, VA=0xca000
+  [49] PID=5, VA=0xbd000
+  [50] PID=5, VA=0xb0000
+  [51] PID=5, VA=0xa3000
+  [52] PID=5, VA=0x96000
+  [53] PID=5, VA=0x89000
+  [54] PID=5, VA=0x7c000
+  [55] PID=5, VA=0x6f000
+  [56] PID=5, VA=0x62000
+  [57] PID=5, VA=0x66000
+  [58] PID=5, VA=0x59000
+  [59] PID=5, VA=0x4c000
+  [60] PID=5, VA=0x3f000
+  [61] PID=5, VA=0x32000
+  [62] PID=5, VA=0x25000
+  [63] PID=5, VA=0x18000
+  [64] PID=5, VA=0xb000
+  [65] PID=5, VA=0xc6000
+  [66] PID=5, VA=0xb9000
+  [67] PID=5, VA=0xac000
+  [68] PID=5, VA=0x9f000
+  [69] PID=5, VA=0x92000
+  [70] PID=5, VA=0x85000
+  [71] PID=5, VA=0x78000
+  [72] PID=5, VA=0x6b000
+  [73] PID=5, VA=0x5e000
+  [74] PID=5, VA=0x51000
+  [75] PID=5, VA=0x55000
+  [76] PID=5, VA=0x48000
+  [77] PID=5, VA=0x3b000
+  [78] PID=5, VA=0x2e000
+  [79] PID=5, VA=0x21000
+  [80] PID=5, VA=0x14000
+  [81] PID=5, VA=0x7000
+  [82] PID=5, VA=0xc2000
+  [83] PID=5, VA=0xb5000
+  [84] PID=5, VA=0xa8000
+  [85] PID=5, VA=0x9b000
+  [86] PID=5, VA=0x8e000
+  [87] PID=5, VA=0x81000
+  [88] PID=5, VA=0x74000
+  [89] PID=5, VA=0x67000
+  [90] PID=5, VA=0x5a000
+  [91] PID=5, VA=0x4d000
+  [92] PID=5, VA=0x40000
+  [93] PID=5, VA=0x44000
+  [94] PID=5, VA=0x37000
+  [95] PID=5, VA=0x2a000
+  [96] PID=5, VA=0x1d000
+  [97] PID=5, VA=0x10000
+  [98] PID=5, VA=0xcb000
+  [99] PID=5, VA=0xbe000
+  [100] PID=5, VA=0xb1000
+  [101] PID=5, VA=0xa4000
+  [102] PID=5, VA=0x97000
+  [103] PID=5, VA=0x8a000
+  [104] PID=5, VA=0x7d000
+  [105] PID=5, VA=0x70000
+  [106] PID=5, VA=0x63000
+  [107] PID=5, VA=0x56000
+  [108] PID=5, VA=0x49000
+  [109] PID=5, VA=0x3c000
+  [110] PID=5, VA=0x2f000
+  [111] PID=5, VA=0x22000
+  [112] PID=5, VA=0x15000
+  [113] PID=5, VA=0x33000
+  [114] PID=5, VA=0x26000
+  [115] PID=5, VA=0x19000
+  [116] PID=5, VA=0xc000
+  [117] PID=5, VA=0xc7000
+  [118] PID=5, VA=0xba000
+  [119] PID=5, VA=0xad000
+  [120] PID=5, VA=0xa0000
+  [121] PID=5, VA=0x93000
+  [122] PID=5, VA=0x86000
+  [123] PID=5, VA=0x79000
+  [124] PID=5, VA=0x6c000
+  [125] PID=5, VA=0x5f000
+  [126] PID=5, VA=0x52000
+  [127] PID=5, VA=0x45000
+  [128] PID=5, VA=0x38000
+  [129] PID=5, VA=0x2b000
+  [130] PID=5, VA=0x1e000
+  [131] PID=5, VA=0x11000
+  [132] PID=5, VA=0x4000
+  [133] PID=4, VA=0x4000
+  [134] PID=4, VA=0x1000
+  [135] PID=1, VA=0x3000
+Total pages in MRU list: 136
+
+--- Iteration 42/50 ---
+Page fault at 0xa6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa6000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa6000
+Page fault at 0xb3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb3000
+Evicting MRU page: PID=5, VA=0xa6000
+Page fault at 0xb3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb3000
+Page fault at 0xc0000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc0000
+Evicting MRU page: PID=5, VA=0xb3000
+Page fault at 0xc0000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc0000
+Page fault at 0x5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5000
+Evicting MRU page: PID=5, VA=0xc0000
+Page fault at 0x5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5000
+Page fault at 0x12000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x12000
+Evicting MRU page: PID=5, VA=0x5000
+Page fault at 0x12000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x12000
+Page fault at 0x1f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1f000
+Evicting MRU page: PID=5, VA=0x12000
+Page fault at 0x1f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1f000
+Page fault at 0x2c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x2c000
+Evicting MRU page: PID=5, VA=0x1f000
+Page fault at 0x2c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x2c000
+Page fault at 0x39000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x39000
+Evicting MRU page: PID=5, VA=0x2c000
+Page fault at 0x39000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x39000
+Page fault at 0x46000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x46000
+Evicting MRU page: PID=5, VA=0x39000
+Page fault at 0x46000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x46000
+Page fault at 0x53000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x53000
+Evicting MRU page: PID=5, VA=0x46000
+Page fault at 0x53000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x53000
+Page fault at 0x60000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x60000
+Evicting MRU page: PID=5, VA=0x53000
+Page fault at 0x60000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x60000
+Page fault at 0x6d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x6d000
+Evicting MRU page: PID=5, VA=0x60000
+Page fault at 0x6d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x6d000
+Page fault at 0x7a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7a000
+Evicting MRU page: PID=5, VA=0x6d000
+Page fault at 0x7a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7a000
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Evicting MRU page: PID=5, VA=0x7a000
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Evicting MRU page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x94000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 610 | Swap-ins: 205 | Swap-outs: 273
+--- Iteration 43/50 ---
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x76000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Evicting MRU page: PID=5, VA=0x76000
+Page fault at 0x83000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Evicting MRU page: PID=5, VA=0x83000
+Page fault at 0x90000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Evicting MRU page: PID=5, VA=0x90000
+Page fault at 0x9d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9d000
+Page fault at 0xb7000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb7000
+Evicting MRU page: PID=5, VA=0x9d000
+Page fault at 0xb7000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb7000
+Page fault at 0xc4000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc4000
+Evicting MRU page: PID=5, VA=0xb7000
+Page fault at 0xc4000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc4000
+Page fault at 0x9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9000
+Evicting MRU page: PID=5, VA=0xc4000
+Page fault at 0x9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9000
+Page fault at 0x16000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x16000
+Evicting MRU page: PID=5, VA=0x9000
+Page fault at 0x16000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x16000
+Page fault at 0x23000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x23000
+Evicting MRU page: PID=5, VA=0x16000
+Page fault at 0x23000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x23000
+Page fault at 0x30000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x30000
+Evicting MRU page: PID=5, VA=0x23000
+Page fault at 0x30000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x30000
+Page fault at 0x3d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3d000
+Evicting MRU page: PID=5, VA=0x30000
+Page fault at 0x3d000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3d000
+Page fault at 0x4a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4a000
+Evicting MRU page: PID=5, VA=0x3d000
+Page fault at 0x4a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4a000
+Page fault at 0x57000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x57000
+Evicting MRU page: PID=5, VA=0x4a000
+Page fault at 0x57000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x57000
+Page fault at 0x64000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x64000
+Evicting MRU page: PID=5, VA=0x57000
+Page fault at 0x64000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x64000
+Page fault at 0x71000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x71000
+Evicting MRU page: PID=5, VA=0x64000
+Page fault at 0x71000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x71000
+Page fault at 0x7e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7e000
+Evicting MRU page: PID=5, VA=0x71000
+Page fault at 0x7e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x7e000
+Page fault at 0x8b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8b000
+Evicting MRU page: PID=5, VA=0x7e000
+Page fault at 0x8b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8b000
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Evicting MRU page: PID=5, VA=0x8b000
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Evicting MRU page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xa5000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 650 | Swap-ins: 225 | Swap-outs: 293
+--- Iteration 44/50 ---
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x87000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Evicting MRU page: PID=5, VA=0x87000
+Page fault at 0x94000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Evicting MRU page: PID=5, VA=0x94000
+Page fault at 0xa1000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Evicting MRU page: PID=5, VA=0xa1000
+Page fault at 0xae000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Evicting MRU page: PID=5, VA=0xae000
+Page fault at 0xbb000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbb000
+Page fault at 0xc8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc8000
+Evicting MRU page: PID=5, VA=0xbb000
+Page fault at 0xc8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc8000
+Page fault at 0xd000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xd000
+Evicting MRU page: PID=5, VA=0xc8000
+Page fault at 0xd000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xd000
+Page fault at 0x1a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1a000
+Evicting MRU page: PID=5, VA=0xd000
+Page fault at 0x1a000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x1a000
+Page fault at 0x27000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x27000
+Evicting MRU page: PID=5, VA=0x1a000
+Page fault at 0x27000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x27000
+Page fault at 0x34000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x34000
+Evicting MRU page: PID=5, VA=0x27000
+Page fault at 0x34000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x34000
+Page fault at 0x41000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x41000
+Evicting MRU page: PID=5, VA=0x34000
+Page fault at 0x41000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x41000
+Page fault at 0x4e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4e000
+Evicting MRU page: PID=5, VA=0x41000
+Page fault at 0x4e000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x4e000
+Page fault at 0x5b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5b000
+Evicting MRU page: PID=5, VA=0x4e000
+Page fault at 0x5b000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x5b000
+Page fault at 0x68000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x68000
+Evicting MRU page: PID=5, VA=0x5b000
+Page fault at 0x68000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x68000
+Page fault at 0x75000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x75000
+Evicting MRU page: PID=5, VA=0x68000
+Page fault at 0x75000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x75000
+Page fault at 0x82000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x82000
+Evicting MRU page: PID=5, VA=0x75000
+Page fault at 0x82000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x82000
+Page fault at 0x8f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8f000
+Evicting MRU page: PID=5, VA=0x82000
+Page fault at 0x8f000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8f000
+Page fault at 0x9c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9c000
+Evicting MRU page: PID=5, VA=0x8f000
+Page fault at 0x9c000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x9c000
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Evicting MRU page: PID=5, VA=0x9c000
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Evicting MRU page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xb6000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 692 | Swap-ins: 246 | Swap-outs: 314
+--- Iteration 45/50 ---
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0x98000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Evicting MRU page: PID=5, VA=0x98000
+Page fault at 0xa5000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Evicting MRU page: PID=5, VA=0xa5000
+Page fault at 0xb2000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Evicting MRU page: PID=5, VA=0xb2000
+Page fault at 0xbf000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0xbf000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 702 | Swap-ins: 251 | Swap-outs: 319
+--- Iteration 46/50 ---
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Evicting MRU page: PID=5, VA=0x3000
+Page fault at 0xa9000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Evicting MRU page: PID=5, VA=0xa9000
+Page fault at 0xb6000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Evicting MRU page: PID=5, VA=0xb6000
+Page fault at 0xc3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Evicting MRU page: PID=5, VA=0xc3000
+Page fault at 0x8000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+Evicting MRU page: PID=5, VA=0x8000
+Page fault at 0x3000: swapped out, requesting swap-in
+Swapping in page: PID=5, VA=0x3000
+  Page Faults: 712 | Swap-ins: 256 | Swap-outs: 324
+--- Iteration 47/50 ---
+  Page Faults: 712 | Swap-ins: 256 | Swap-outs: 324
+--- Iteration 48/50 ---
+  Page Faults: 712 | Swap-ins: 256 | Swap-outs: 324
+--- Iteration 49/50 ---
+  Page Faults: 712 | Swap-ins: 256 | Swap-outs: 324
+--- Iteration 50/50 ---
+  Page Faults: 712 | Swap-ins: 256 | Swap-outs: 324
+
+  Current MRU List:
+=== MRU List (Most Recent -> Least Recent) ===
+  [0] PID=5, VA=0x3000
+  [1] PID=5, VA=0xaa000
+  [2] PID=5, VA=0x95000
+  [3] PID=5, VA=0x99000
+  [4] PID=5, VA=0x8c000
+  [5] PID=5, VA=0x7f000
+  [6] PID=5, VA=0x72000
+  [7] PID=5, VA=0x65000
+  [8] PID=5, VA=0x58000
+  [9] PID=5, VA=0x4b000
+  [10] PID=5, VA=0x3e000
+  [11] PID=5, VA=0x31000
+  [12] PID=5, VA=0x24000
+  [13] PID=5, VA=0x17000
+  [14] PID=5, VA=0xa000
+  [15] PID=5, VA=0xc5000
+  [16] PID=5, VA=0xb8000
+  [17] PID=5, VA=0xab000
+  [18] PID=5, VA=0x9e000
+  [19] PID=5, VA=0x91000
+  [20] PID=5, VA=0x84000
+  [21] PID=5, VA=0x88000
+  [22] PID=5, VA=0x7b000
+  [23] PID=5, VA=0x6e000
+  [24] PID=5, VA=0x61000
+  [25] PID=5, VA=0x54000
+  [26] PID=5, VA=0x47000
+  [27] PID=5, VA=0x3a000
+  [28] PID=5, VA=0x2d000
+  [29] PID=5, VA=0x20000
+  [30] PID=5, VA=0x13000
+  [31] PID=5, VA=0x6000
+  [32] PID=5, VA=0xc1000
+  [33] PID=5, VA=0xb4000
+  [34] PID=5, VA=0xa7000
+  [35] PID=5, VA=0x9a000
+  [36] PID=5, VA=0x8d000
+  [37] PID=5, VA=0x80000
+  [38] PID=5, VA=0x73000
+  [39] PID=5, VA=0x77000
+  [40] PID=5, VA=0x6a000
+  [41] PID=5, VA=0x5d000
+  [42] PID=5, VA=0x50000
+  [43] PID=5, VA=0x43000
+  [44] PID=5, VA=0x36000
+  [45] PID=5, VA=0x29000
+  [46] PID=5, VA=0x1c000
+  [47] PID=5, VA=0xf000
+  [48] PID=5, VA=0xca000
+  [49] PID=5, VA=0xbd000
+  [50] PID=5, VA=0xb0000
+  [51] PID=5, VA=0xa3000
+  [52] PID=5, VA=0x96000
+  [53] PID=5, VA=0x89000
+  [54] PID=5, VA=0x7c000
+  [55] PID=5, VA=0x6f000
+  [56] PID=5, VA=0x62000
+  [57] PID=5, VA=0x66000
+  [58] PID=5, VA=0x59000
+  [59] PID=5, VA=0x4c000
+  [60] PID=5, VA=0x3f000
+  [61] PID=5, VA=0x32000
+  [62] PID=5, VA=0x25000
+  [63] PID=5, VA=0x18000
+  [64] PID=5, VA=0xb000
+  [65] PID=5, VA=0xc6000
+  [66] PID=5, VA=0xb9000
+  [67] PID=5, VA=0xac000
+  [68] PID=5, VA=0x9f000
+  [69] PID=5, VA=0x92000
+  [70] PID=5, VA=0x85000
+  [71] PID=5, VA=0x78000
+  [72] PID=5, VA=0x6b000
+  [73] PID=5, VA=0x5e000
+  [74] PID=5, VA=0x51000
+  [75] PID=5, VA=0x55000
+  [76] PID=5, VA=0x48000
+  [77] PID=5, VA=0x3b000
+  [78] PID=5, VA=0x2e000
+  [79] PID=5, VA=0x21000
+  [80] PID=5, VA=0x14000
+  [81] PID=5, VA=0x7000
+  [82] PID=5, VA=0xc2000
+  [83] PID=5, VA=0xb5000
+  [84] PID=5, VA=0xa8000
+  [85] PID=5, VA=0x9b000
+  [86] PID=5, VA=0x8e000
+  [87] PID=5, VA=0x81000
+  [88] PID=5, VA=0x74000
+  [89] PID=5, VA=0x67000
+  [90] PID=5, VA=0x5a000
+  [91] PID=5, VA=0x4d000
+  [92] PID=5, VA=0x40000
+  [93] PID=5, VA=0x44000
+  [94] PID=5, VA=0x37000
+  [95] PID=5, VA=0x2a000
+  [96] PID=5, VA=0x1d000
+  [97] PID=5, VA=0x10000
+  [98] PID=5, VA=0xcb000
+  [99] PID=5, VA=0xbe000
+  [100] PID=5, VA=0xb1000
+  [101] PID=5, VA=0xa4000
+  [102] PID=5, VA=0x97000
+  [103] PID=5, VA=0x8a000
+  [104] PID=5, VA=0x7d000
+  [105] PID=5, VA=0x70000
+  [106] PID=5, VA=0x63000
+  [107] PID=5, VA=0x56000
+  [108] PID=5, VA=0x49000
+  [109] PID=5, VA=0x3c000
+  [110] PID=5, VA=0x2f000
+  [111] PID=5, VA=0x22000
+  [112] PID=5, VA=0x15000
+  [113] PID=5, VA=0x33000
+  [114] PID=5, VA=0x26000
+  [115] PID=5, VA=0x19000
+  [116] PID=5, VA=0xc000
+  [117] PID=5, VA=0xc7000
+  [118] PID=5, VA=0xba000
+  [119] PID=5, VA=0xad000
+  [120] PID=5, VA=0xa0000
+  [121] PID=5, VA=0x93000
+  [122] PID=5, VA=0x86000
+  [123] PID=5, VA=0x79000
+  [124] PID=5, VA=0x6c000
+  [125] PID=5, VA=0x5f000
+  [126] PID=5, VA=0x52000
+  [127] PID=5, VA=0x45000
+  [128] PID=5, VA=0x38000
+  [129] PID=5, VA=0x2b000
+  [130] PID=5, VA=0x1e000
+  [131] PID=5, VA=0x11000
+  [132] PID=5, VA=0x4000
+  [133] PID=4, VA=0x4000
+  [134] PID=4, VA=0x1000
+  [135] PID=1, VA=0x3000
+Total pages in MRU list: 136
+
+
+=== Final Statistics ===
+Total Page Faults: 712
+Total Swap-ins:    256
+Total Swap-outs:   324
+
+Final MRU List:
+=== MRU List (Most Recent -> Least Recent) ===
+  [0] PID=5, VA=0x3000
+  [1] PID=5, VA=0xaa000
+  [2] PID=5, VA=0x95000
+  [3] PID=5, VA=0x99000
+  [4] PID=5, VA=0x8c000
+  [5] PID=5, VA=0x7f000
+  [6] PID=5, VA=0x72000
+  [7] PID=5, VA=0x65000
+  [8] PID=5, VA=0x58000
+  [9] PID=5, VA=0x4b000
+  [10] PID=5, VA=0x3e000
+  [11] PID=5, VA=0x31000
+  [12] PID=5, VA=0x24000
+  [13] PID=5, VA=0x17000
+  [14] PID=5, VA=0xa000
+  [15] PID=5, VA=0xc5000
+  [16] PID=5, VA=0xb8000
+  [17] PID=5, VA=0xab000
+  [18] PID=5, VA=0x9e000
+  [19] PID=5, VA=0x91000
+  [20] PID=5, VA=0x84000
+  [21] PID=5, VA=0x88000
+  [22] PID=5, VA=0x7b000
+  [23] PID=5, VA=0x6e000
+  [24] PID=5, VA=0x61000
+  [25] PID=5, VA=0x54000
+  [26] PID=5, VA=0x47000
+  [27] PID=5, VA=0x3a000
+  [28] PID=5, VA=0x2d000
+  [29] PID=5, VA=0x20000
+  [30] PID=5, VA=0x13000
+  [31] PID=5, VA=0x6000
+  [32] PID=5, VA=0xc1000
+  [33] PID=5, VA=0xb4000
+  [34] PID=5, VA=0xa7000
+  [35] PID=5, VA=0x9a000
+  [36] PID=5, VA=0x8d000
+  [37] PID=5, VA=0x80000
+  [38] PID=5, VA=0x73000
+  [39] PID=5, VA=0x77000
+  [40] PID=5, VA=0x6a000
+  [41] PID=5, VA=0x5d000
+  [42] PID=5, VA=0x50000
+  [43] PID=5, VA=0x43000
+  [44] PID=5, VA=0x36000
+  [45] PID=5, VA=0x29000
+  [46] PID=5, VA=0x1c000
+  [47] PID=5, VA=0xf000
+  [48] PID=5, VA=0xca000
+  [49] PID=5, VA=0xbd000
+  [50] PID=5, VA=0xb0000
+  [51] PID=5, VA=0xa3000
+  [52] PID=5, VA=0x96000
+  [53] PID=5, VA=0x89000
+  [54] PID=5, VA=0x7c000
+  [55] PID=5, VA=0x6f000
+  [56] PID=5, VA=0x62000
+  [57] PID=5, VA=0x66000
+  [58] PID=5, VA=0x59000
+  [59] PID=5, VA=0x4c000
+  [60] PID=5, VA=0x3f000
+  [61] PID=5, VA=0x32000
+  [62] PID=5, VA=0x25000
+  [63] PID=5, VA=0x18000
+  [64] PID=5, VA=0xb000
+  [65] PID=5, VA=0xc6000
+  [66] PID=5, VA=0xb9000
+  [67] PID=5, VA=0xac000
+  [68] PID=5, VA=0x9f000
+  [69] PID=5, VA=0x92000
+  [70] PID=5, VA=0x85000
+  [71] PID=5, VA=0x78000
+  [72] PID=5, VA=0x6b000
+  [73] PID=5, VA=0x5e000
+  [74] PID=5, VA=0x51000
+  [75] PID=5, VA=0x55000
+  [76] PID=5, VA=0x48000
+  [77] PID=5, VA=0x3b000
+  [78] PID=5, VA=0x2e000
+  [79] PID=5, VA=0x21000
+  [80] PID=5, VA=0x14000
+  [81] PID=5, VA=0x7000
+  [82] PID=5, VA=0xc2000
+  [83] PID=5, VA=0xb5000
+  [84] PID=5, VA=0xa8000
+  [85] PID=5, VA=0x9b000
+  [86] PID=5, VA=0x8e000
+  [87] PID=5, VA=0x81000
+  [88] PID=5, VA=0x74000
+  [89] PID=5, VA=0x67000
+  [90] PID=5, VA=0x5a000
+  [91] PID=5, VA=0x4d000
+  [92] PID=5, VA=0x40000
+  [93] PID=5, VA=0x44000
+  [94] PID=5, VA=0x37000
+  [95] PID=5, VA=0x2a000
+  [96] PID=5, VA=0x1d000
+  [97] PID=5, VA=0x10000
+  [98] PID=5, VA=0xcb000
+  [99] PID=5, VA=0xbe000
+  [100] PID=5, VA=0xb1000
+  [101] PID=5, VA=0xa4000
+  [102] PID=5, VA=0x97000
+  [103] PID=5, VA=0x8a000
+  [104] PID=5, VA=0x7d000
+  [105] PID=5, VA=0x70000
+  [106] PID=5, VA=0x63000
+  [107] PID=5, VA=0x56000
+  [108] PID=5, VA=0x49000
+  [109] PID=5, VA=0x3c000
+  [110] PID=5, VA=0x2f000
+  [111] PID=5, VA=0x22000
+  [112] PID=5, VA=0x15000
+  [113] PID=5, VA=0x33000
+  [114] PID=5, VA=0x26000
+  [115] PID=5, VA=0x19000
+  [116] PID=5, VA=0xc000
+  [117] PID=5, VA=0xc7000
+  [118] PID=5, VA=0xba000
+  [119] PID=5, VA=0xad000
+  [120] PID=5, VA=0xa0000
+  [121] PID=5, VA=0x93000
+  [122] PID=5, VA=0x86000
+  [123] PID=5, VA=0x79000
+  [124] PID=5, VA=0x6c000
+  [125] PID=5, VA=0x5f000
+  [126] PID=5, VA=0x52000
+  [127] PID=5, VA=0x45000
+  [128] PID=5, VA=0x38000
+  [129] PID=5, VA=0x2b000
+  [130] PID=5, VA=0x1e000
+  [131] PID=5, VA=0x11000
+  [132] PID=5, VA=0x4000
+  [133] PID=4, VA=0x4000
+  [134] PID=4, VA=0x1000
+  [135] PID=1, VA=0x3000
+Total pages in MRU list: 136
+
+ MRU Memory Test PASSED!
+  All data integrity checks passed.
+  MRU page replacement policy working correctly.
+

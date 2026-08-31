@@ -1,0 +1,43 @@
+Algorithm Overview
+Lottery Scheduling
+We have implemented Lottery Scheduling, a probabilistic, proportional-share scheduling algorithm originally developed by Carl Waldspurger. This algorithm assigns "lottery tickets" to processes and conducts random drawings to determine which process runs next.
+
+Why Lottery Scheduling?
+1. Proportional Fairness
+    • Provides proportional CPU allocation based on ticket ownership
+    • Processes with more tickets receive proportionally more CPU time
+2. Starvation Avoidance
+    • Every process holds at least one ticket, guaranteeing eventual selection
+    • No process can be permanently starved of CPU time
+3. Responsive Priority Changes
+    • User-controllable priority through system calls
+Disadvantages
+Short-term Unpredictability
+    • Random selection causes temporary deviations from expected proportions
+    • High-priority processes might occasionally wait longer than expected
+Ticket Management Overhead
+    • Requires two-pass algorithm (count + select)
+    • Additional system calls for ticket manipulation
+    • Manual ticket allocation policies needed
+Performance Characteristics
+
+-Best-Case Scenarios
+Batch Processing Systems
+    • Long-running computational tasks
+    • CPU-intensive workloads with varying importance levels
+Multi-tenant Environments
+    • Fair resource sharing among different users
+    • Guaranteed minimum resource allocation through ticket reservationsx`
+-Poor-Case Scenarios
+Real-time Systems
+    • Random selection don’t always meet the deterministic deadlines
+    • Unpredictable response times for high-priority tasks
+Interactive Applications
+    • Short-term unfairness may impact user experience
+    • GUI applications requiring consistent frame rates
+I/O-Intensive Workloads
+    • Algorithm doesn't account for I/O blocking behavior
+    • CPU-bound processes may receive excessive priority over I/O-bound ones
+
+References:
+https://www.geeksforgeeks.org/operating-systems/lottery-process-scheduling-in-operating-system/

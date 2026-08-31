@@ -1,0 +1,85 @@
+$ lottery_test2
+program with pid: 3 with tickets 10
+program with pid: 8 with tickets 10
+program with pid: 8 with tickets 10
+program with pid: 8 with tickets 10
+program with pid: 8 with tickets 10
+program with pid: 8 with tickets 10
+Starting lottery scheduling mixed test...
+program with pid: 11 with tickets 10
+Z
+program with pid: 10 with tickets 10
+Y
+program with pid: 10 with tickets 300
+Y
+program with pid: 11 with tickets 200
+program with pid: 10 with tickets 300
+Y
+program with pid: 9 with tickets 10
+X
+program with pid: 10 with tickets 300
+Y
+program with pid: 11 with tickets 200
+Z
+program with pid: 10 with tickets 300
+program with pid: 10 with tickets 300
+Y
+program with pid: 11 with tickets 200
+program with pid: 10 with tickets 300
+Y
+program with pid: 10 with tickets 300
+
+CPU-bound Y finished.
+program with pid: 9 with tickets 50
+X
+program with pid: 9 with tickets 50
+program with pid: 11 with tickets 200
+Z
+program with pid: 9 with tickets 50
+X
+program with pid: 9 with tickets 50
+X
+program with pid: 11 with tickets 200
+program with pid: 9 with tickets 50
+X
+program with pid: 11 with tickets 200
+Z
+program with pid: 9 with tickets 50
+X
+program with pid: 9 with tickets 50
+program with pid: 11 with tickets 200
+program with pid: 9 with tickets 50
+
+CPU-bound X finished.
+program with pid: 8 with tickets 10
+program with pid: 11 with tickets 200
+Z
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+Z
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+Z
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+Z
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+Z
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+Z
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+program with pid: 11 with tickets 200
+
+IO-bound Z finished.
+program with pid: 8 with tickets 10
+
+Lottery mixed test finished.
+program with pid: 3 with tickets 10
